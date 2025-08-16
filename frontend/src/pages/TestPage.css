@@ -1,0 +1,272 @@
+.test-page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.test-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.test-header h1 {
+  color: #333;
+  margin-bottom: 0.5rem;
+  font-size: 2.5rem;
+}
+
+.test-header p {
+  color: #666;
+  margin-bottom: 1.5rem;
+  font-size: 1.1rem;
+}
+
+.tech-stack {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.tech-badge {
+  padding: 0.5rem 1rem;
+  border-radius: 25px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.tech-badge.mongodb {
+  background: #47a248;
+}
+.tech-badge.express {
+  background: #000000;
+}
+.tech-badge.react {
+  background: #61dafb;
+  color: #000;
+}
+.tech-badge.node {
+  background: #339933;
+}
+
+.test-controls {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.control-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.embed-code-section {
+  margin-bottom: 2rem;
+}
+
+.embed-code-section h2 {
+  margin-top: 0;
+  color: #333;
+}
+
+.code-container {
+  position: relative;
+  margin-top: 1rem;
+}
+
+.embed-code {
+  background: #1e293b;
+  color: #f1f5f9;
+  padding: 1.5rem;
+  border-radius: 8px;
+  font-size: 0.875rem;
+  overflow-x: auto;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.copy-btn {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+}
+
+.test-content {
+  margin-bottom: 2rem;
+}
+
+.test-content h2 {
+  margin-top: 0;
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.content-card {
+  background: #f8fafc;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+.content-card h3 {
+  margin-top: 0;
+  color: #47a248;
+  margin-bottom: 1rem;
+}
+
+.content-card ul {
+  margin: 0;
+  padding-left: 1.5rem;
+}
+
+.content-card li {
+  margin-bottom: 0.5rem;
+  color: #555;
+  line-height: 1.4;
+}
+
+.instructions {
+  background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+  border: 2px solid #3b82f6;
+  margin-bottom: 2rem;
+}
+
+.instructions h2 {
+  margin-top: 0;
+  color: #1e40af;
+  margin-bottom: 1.5rem;
+}
+
+.instruction-steps {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.step {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.step-number {
+  background: #3b82f6;
+  color: white;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+.step-content h3 {
+  margin: 0 0 0.5rem 0;
+  color: #333;
+}
+
+.step-content p {
+  margin: 0;
+  color: #666;
+  line-height: 1.5;
+}
+
+.widget-info {
+  background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+  border: 2px solid #22c55e;
+}
+
+.widget-info h2 {
+  margin-top: 0;
+  color: #15803d;
+  margin-bottom: 1.5rem;
+}
+
+.config-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.config-item {
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+  border: 1px solid #d1fae5;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.config-item strong {
+  color: #15803d;
+  font-size: 0.875rem;
+}
+
+.config-item code {
+  background: #f3f4f6;
+  padding: 0.5rem;
+  border-radius: 4px;
+  font-family: "Courier New", monospace;
+  font-size: 0.875rem;
+  color: #374151;
+  border: 1px solid #d1d5db;
+}
+
+@media (max-width: 768px) {
+  .test-page {
+    padding: 1rem;
+  }
+
+  .test-header h1 {
+    font-size: 2rem;
+  }
+
+  .control-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .step {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .embed-code {
+    font-size: 0.75rem;
+  }
+
+  .copy-btn {
+    position: static;
+    margin-top: 1rem;
+  }
+
+  .config-grid {
+    grid-template-columns: 1fr;
+  }
+}
